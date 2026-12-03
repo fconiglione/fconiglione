@@ -1,7 +1,6 @@
 ## Hi there 👋 I'm Francesco
 
 [![Website](https://img.shields.io/badge/francescoconiglione.com-18181B?style=flat-square)](https://francescoconiglione.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francescoconiglione)
 [![PyPI](https://img.shields.io/badge/PyPI-clientcaptain-3775A9?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/clientcaptain/)
 [![Book](https://img.shields.io/badge/Book-The_Definition_of_Normal-18181B?style=flat-square&logo=amazon&logoColor=white)](https://a.co/d/8VoUU0w)
 
